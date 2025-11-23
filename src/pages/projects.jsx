@@ -3,7 +3,6 @@ import { Helmet } from "react-helmet";
 
 import NavBar from "../components/common/navBar";
 import Footer from "../components/common/footer";
-import Logo from "../components/common/logo";
 import AllProjects from "../components/projects/allProjects";
 
 import INFO from "../data/user";
@@ -32,28 +31,17 @@ const Projects = () => {
 			<div className="page-content">
 				<NavBar active="projects" />
 				<div className="content-wrapper">
-					<div className="projects-logo-container">
-						<div className="projects-logo">
-							<Logo width={46} />
-						</div>
-					</div>
 					<div className="projects-container">
 						<div className="title projects-title">
-							Things I’ve made trying to put my dent in the
-							universe.
+							Projects I’ve created from my first year in Computer Science until the present.
 						</div>
 
 						<div className="subtitle projects-subtitle">
-							I've worked on a variety of projects over the years
-							and I'm proud of the progress I've made. Many of
-							these projects are open-source and available for
-							others to explore and contribute to. If you're
-							interested in any of the projects I've worked on,
-							please feel free to check out the code and suggest
-							any improvements or enhancements you might have in
-							mind. Collaborating with others is a great way to
-							learn and grow, and I'm always open to new ideas and
-							feedback.
+							Throughout my journey as a third-year Computer Science student, I’ve worked on projects that highlight my growth in building practical 
+							and user-focused applications. Each project reflects my commitment to learning, exploring new ideas, and improving my development 
+							skills through hands-on experience. Some of my projects are available for others to view and explore. If you’re interested, feel free 
+							to check out the code or share any suggestions for enhancement. I value collaboration and feedback, as they help me refine my work and 
+							continue evolving as a developer.
 						</div>
 
 						<div className="projects-list">

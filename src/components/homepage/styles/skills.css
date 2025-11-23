@@ -1,0 +1,18 @@
+@import "../../../data/styles.css";
+
+.skills-body {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	align-items: center;
+	justify-content: center;
+	padding: 10px;
+}
+
+.skill {
+	background-color: var(--quaternary-color);
+	color: var(--secondary-color);
+	padding: 5px 10px;
+	border-radius: 5px;
+	font-size: 14px;
+}

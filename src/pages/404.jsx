@@ -8,8 +8,6 @@ import Logo from "../components/common/logo";
 
 import INFO from "../data/user";
 
-import "./styles/404.css";
-
 const Notfound = () => {
 	useEffect(() => {
 		document.title = `404 | ${INFO.main.title}`;
